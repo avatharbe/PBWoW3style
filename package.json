@@ -15,6 +15,6 @@
 		"stylelint": "^16.26.1"
 	},
 	"optionalDependencies": {
-		"vnu-jar": "^26.10.2"
+		"vnu-jar": "^26.12.22"
 	}
 }
